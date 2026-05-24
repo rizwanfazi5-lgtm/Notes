@@ -1,0 +1,6 @@
+{
+  "name": "NoteFlow",
+  "description": "A premium, modern Material 3 offline-first Notes and Tasks application with AI capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
